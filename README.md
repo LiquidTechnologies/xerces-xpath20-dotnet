@@ -1,3 +1,9 @@
+# Why its been forked
+
+These tests are used as part of the build for [LiquidTechnologies/xerces-dotnet](https://github.com/LiquidTechnologies/xerces-dotnet). 
+
+This folder serves as a backup of those tests.
+
 # XPath 2.0
 This github repository, contains implementation and test case sources, for an <a href="https://www.w3.org/TR/xpath20">XPath 2.0</a> processor used by 
 <a href="https://xerces.apache.org/xerces2-j">Apache Xerces's XML Schema 1.1 processor</a>. This XPath 2.0 processor, can be used as a general purpose 
@@ -12,3 +18,4 @@ The XPath 2.0 processor, hosted on this repository, supports Java 1.7 and above.
 
 This XPath 2.0 processor, was originally designed and developed by Andrea Bittau, which he donated to <a href="https://www.eclipse.org">Eclipse Foundation</a>.
 The XPath 2.0 processor, was later somewhat improved at Eclipse Foundation, to bring its compliance as with the W3C XPath 2.0 test suite.
+
